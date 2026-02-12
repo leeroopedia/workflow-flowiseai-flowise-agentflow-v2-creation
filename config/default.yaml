@@ -1,0 +1,31 @@
+# Flowise Agentflow V2 Creation - Default Configuration
+# --------------------------------------------------
+# Copy this file to config/local.yaml and customize for your environment.
+
+# Flowise server connection
+server:
+  base_url: "http://localhost:3000"
+  api_key: ""              # Set your Flowise API key here
+  timeout: 120             # Request timeout in seconds
+
+# Agentflow defaults
+agentflow:
+  name: "My Agent Flow"
+  type: "AGENTFLOW"
+  deployed: false
+  is_public: false
+
+# AI generator settings
+generator:
+  chat_model: ""           # LLM model name for the AI generator (leave empty for default)
+  credential_id: ""        # Credential ID for the generator model
+
+# Execution monitoring
+execution:
+  poll_interval: 2.0       # Seconds between status polls (when not using socket.io)
+  timeout: 300             # Max execution time in seconds before giving up
+
+# Logging
+logging:
+  level: "INFO"            # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
